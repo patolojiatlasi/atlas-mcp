@@ -1,6 +1,11 @@
-# Histopathology Atlas for ChatGPT & Claude
+# Histopathology Atlas MCP | Whole-Slide Images for AI Assistants
 
-Search the [Patoloji Atlası](https://www.patolojiatlasi.com) / [Histopathology Atlas](https://www.histopathologyatlas.com) from inside your AI assistant and zoom into real whole-slide images without leaving the chat.
+A read-only Model Context Protocol (MCP) server for digital pathology education. Search the [Histopathology Atlas](https://www.histopathologyatlas.com/) and [Patoloji Atlası](https://www.patolojiatlasi.com/) by diagnosis, organ or stain in English or Turkish. Open real whole-slide images (WSI) in an interactive OpenSeadragon viewer in compatible clients such as ChatGPT and Claude.
+
+- **Pathologists and trainees:** Find a teaching case or compare available stains with links back to the source atlas.
+- **Computational pathology developers:** See the [MCP tools](#what-you-get) and [development notes](#development) for case search and the embedded viewer.
+
+**Türkçe:** Türkçe ve İngilizce Patoloji Atlası olgularını yapay zekâ asistanınızdan arayın ve tüm kesit görüntülerini sanal mikroskopta inceleyin.
 
 > *"Show me a gastric signet ring cell carcinoma slide"* · *"Lenfositik gastritte CD3 boyasını göster"* · *"Give me a quiz case"*
 
