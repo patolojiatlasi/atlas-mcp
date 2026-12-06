@@ -24,7 +24,7 @@ Server URL:
 https://atlas-mcp.serdarbalci.workers.dev/mcp
 ```
 
-No authentication is needed.
+No authentication is needed. The menu names below can change when the apps are updated; if you cannot find an item, search the app's help for "custom connector" (Claude) or "developer mode" and "MCP" (ChatGPT).
 
 | App | Requirements | Steps |
 |---|---|---|
@@ -58,6 +58,7 @@ Both tools are read-only. The viewer is built on the open [MCP Apps](https://git
 - Bugs, wrong slide titles, missing cases: [open an issue](https://github.com/patolojiatlasi/atlas-mcp/issues).
 - About the atlas content: [patolojiatlasi.github.io issues](https://github.com/patolojiatlasi/patolojiatlasi.github.io/issues).
 - Email: serdarbalci@serdarbalci.com
+- Author: Serdar Balcı, Memorial Patoloji ([ORCID 0000-0002-7852-3851](https://orcid.org/0000-0002-7852-3851)).
 
 ## Licence
 

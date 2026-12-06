@@ -1,6 +1,13 @@
 {
   "name": "atlas-mcp",
   "private": true,
+  "description": "Read-only MCP Apps server that lets ChatGPT, Claude and other MCP clients search the Histopathology Atlas / Patoloji Atlası and open whole-slide images in an interactive OpenSeadragon viewer (Cloudflare Workers).",
+  "keywords": ["mcp", "model-context-protocol", "mcp-apps", "pathology", "histopathology", "digital-pathology", "whole-slide-imaging", "openseadragon", "medical-education", "cloudflare-workers", "chatgpt", "claude", "patoloji"],
+  "license": "MIT",
+  "author": "Serdar Balcı (https://orcid.org/0000-0002-7852-3851)",
+  "homepage": "https://github.com/patolojiatlasi/atlas-mcp#readme",
+  "repository": { "type": "git", "url": "git+https://github.com/patolojiatlasi/atlas-mcp.git" },
+  "bugs": { "url": "https://github.com/patolojiatlasi/atlas-mcp/issues" },
   "type": "module",
   "engines": {
     "node": ">=22"
